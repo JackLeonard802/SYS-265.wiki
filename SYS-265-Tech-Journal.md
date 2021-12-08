@@ -119,5 +119,13 @@ One of the most commonly used docker commands that I have found is `docker run`.
     ii. add PuTTY .msi and assign to deploy
 ###   f. update GP on wks01
     i. `gpupdate /force`
+
 ## Creating an OU in powershell
-###
+###   a. New-ADOrganizationalUnit -Name [name] -Path [path]
+
+## Deleting an OU
+###   a. Remove-ADOrganizationalUnit -Identity "OU=[name], [path]" -Recursive
+
+## Moving items to a new OU
+###   a. via GUI
+###   b. via Powershell
