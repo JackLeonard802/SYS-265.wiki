@@ -81,6 +81,17 @@ https://docs.docker.com/samples/wordpress/#:~:text=version%3A%20%223.9%22%0A%20%
 ###   d.  build project
     i. `docker-compose up -d`
 
+## Networking and netplan in Ubuntu
+###   a. sudo vi /etc/netplan/00-installer-config.yaml
+###   b. under en01: addresses: - [IP]
+###   c. under gateway4: - [gateway]
+###   d. under nameservers: addresses: [DNS]
+## Adding named sudo user on Ubuntu
+###   a. adduser [user]
+###   b. usermod -aG sudo [user]
+
+One of the most commonly used docker commands that I have found is `docker run`. It can be used to deploy containerized applications, such as the python web server, archlinux, and hello-world.
+
 # DFS Lab
 ## 1. Install file server role on DFS1/2
 ## 2. Create share on DFS1
@@ -108,3 +119,5 @@ https://docs.docker.com/samples/wordpress/#:~:text=version%3A%20%223.9%22%0A%20%
     ii. add PuTTY .msi and assign to deploy
 ###   f. update GP on wks01
     i. `gpupdate /force`
+## Creating an OU in powershell
+###
