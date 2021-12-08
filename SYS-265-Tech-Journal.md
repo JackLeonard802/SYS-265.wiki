@@ -128,4 +128,9 @@ One of the most commonly used docker commands that I have found is `docker run`.
 
 ## Moving items to a new OU
 ###   a. via GUI
+    i. as simple as dragging and dropping items into new OU
 ###   b. via Powershell
+    i. Move-ADObject –Identity “[full LDAP path]” -TargetPath "[target path]"
+
+## Searching the Event Log using Powershell
+### a. Get-WinEvent -LogName 'Application'
